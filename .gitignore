@@ -56,5 +56,5 @@ tsconfig.tsbuildinfo
 .env
 .turbo
 .vscode
-storage
+/storage
 /config
